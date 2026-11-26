@@ -1,0 +1,831 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 9 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 4093
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 57.02362 762.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 18 Tf
+22 TL
+157.6072 0 Td
+(COMPBOX STUDIO) Tj
+T*
+-157.6072 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 732.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 14 Tf
+18 TL
+(Nand to Tetris \227 Hack Computer Capstone Project) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 721.8661 cm
+Q
+q
+1 0 0 1 57.02362 691.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 14 Tf
+18 TL
+(Student Name) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 680.8661 cm
+Q
+q
+1 0 0 1 57.02362 662.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Bhavishya) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 657.8661 cm
+Q
+q
+1 0 0 1 57.02362 627.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 14 Tf
+18 TL
+(Roll Number) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 616.8661 cm
+Q
+q
+1 0 0 1 57.02362 598.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(2501730203) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 593.8661 cm
+Q
+q
+1 0 0 1 57.02362 563.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 14 Tf
+18 TL
+(Personal Number \050K\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 552.8661 cm
+Q
+q
+1 0 0 1 57.02362 534.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(07) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 529.8661 cm
+Q
+q
+1 0 0 1 57.02362 499.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 14 Tf
+18 TL
+(Project) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 488.8661 cm
+Q
+q
+1 0 0 1 57.02362 470.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Make the Computer Draw a Box) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 465.8661 cm
+Q
+q
+1 0 0 1 57.02362 435.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 14 Tf
+18 TL
+(Project summary) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 417.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(CompBox Studio is a browser\055based Hack computer simulator and box\055drawing demonstration\056 It combines) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 399.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(a live screen\054 CPU register monitor\054 memory address inspector\054 keyboard controls\054 and configurable box) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 381.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(parameters in a responsive dashboard\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 376.8661 cm
+Q
+q
+1 0 0 1 57.02362 358.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Configuration for Display number \075 07) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 340.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Parameter) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 335.8661 cm
+Q
+q
+1 0 0 1 57.02362 317.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Value) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 312.8661 cm
+Q
+q
+1 0 0 1 57.02362 294.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Starting screen row) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 289.8661 cm
+Q
+q
+1 0 0 1 57.02362 271.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(24) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 266.8661 cm
+Q
+q
+1 0 0 1 57.02362 248.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Starting column) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 243.8661 cm
+Q
+q
+1 0 0 1 57.02362 225.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(0 \050left edge\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 220.8661 cm
+Q
+q
+1 0 0 1 57.02362 202.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Height) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 197.8661 cm
+Q
+q
+1 0 0 1 57.02362 179.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(20 rows \050rows 24\22643\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 174.8661 cm
+Q
+q
+1 0 0 1 57.02362 156.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Width) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 151.8661 cm
+Q
+q
+1 0 0 1 57.02362 133.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(16 pixels \0501 screen word\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 128.8661 cm
+Q
+q
+1 0 0 1 57.02362 110.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Starting address) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 105.8661 cm
+Q
+q
+1 0 0 1 57.02362 87.86614 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(16384 \053 32 \327 24 \075 17152) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 82.86614 cm
+Q
+q
+1 0 0 1 57.02362 64.86614 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Last screen word) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 59.86614 cm
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 3482
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 57.02362 772.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(16384 \053 32 \327 43 \075 17760) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 767.8661 cm
+Q
+q
+1 0 0 1 57.02362 749.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(K mod 3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.8661 cm
+Q
+q
+1 0 0 1 57.02362 726.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(0) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 721.8661 cm
+Q
+q
+1 0 0 1 57.02362 691.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 14 Tf
+18 TL
+(How it works) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 673.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(The assembly program reads the keyboard\055mapped memory address \050KBD\051\056 When a key is pressed\054 it) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 655.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(writes the black pixel pattern to the configured screen word for each of 20 rows\056 When the key is released\054 it) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 637.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(writes white to clear the box\056 Each Hack screen row contains 32 words\054 so moving down one row advances) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 619.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(the screen address by 32\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 614.8661 cm
+Q
+q
+1 0 0 1 57.02362 584.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 14 Tf
+18 TL
+(Dashboard features) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 566.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+<7f204c6976652035313220d720323536204861636b2073637265656e2076697375616c697a6174696f6e> Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 561.8661 cm
+Q
+q
+1 0 0 1 57.02362 556.8661 cm
+Q
+q
+1 0 0 1 57.02362 538.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+<7f204350552070726f6772616d20636f756e74657220616e6420412f44207265676973746572206d6f6e69746f72696e67> Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 520.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+<7f204b6579626f61726420686f6c642c20746f67676c652c2070617573652c2073696e676c652d737465702c20616e6420726573657420636f6e74726f6c73> Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 502.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+<7f2052414d2c2053435245454e2c20616e64204b4244206164647265737320696e7370656374696f6e> Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 484.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+<7f204564697461626c65204b2c20726f772c20636f6c756d6e2c206865696768742c20616e6420776964746820706172616d6574657273> Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 466.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+<7f204d61676e69666965642073637265656e207072657669657720616e6420726573706f6e73697665206461726b2064617368626f617264205549> Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 461.8661 cm
+Q
+q
+1 0 0 1 57.02362 443.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Project files) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 425.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(index\056html contains the dashboard and simulator\056 The capstone folder contains CPU\056hdl\054 Memory\056hdl\054) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 407.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Computer\056hdl\054 Box\056asm\054 Box\056hack\054 and assembler\056py\056 The tests folder contains the supplied test assets\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 389.8661 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 10 Tf
+12 TL
+(Rebuild the machine code with\072 python capstone\057assembler\056py capstone\057Box\056asm) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 57.02362 384.8661 cm
+Q
+q
+1 0 0 1 57.02362 379.8661 cm
+Q
+
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000119 00000 n 
+0000000168 00000 n 
+0000000367 00000 n 
+0000004512 00000 n 
+0000004553 00000 n 
+0000004660 00000 n 
+0000004772 00000 n 
+0000004972 00000 n 
+trailer
+<<
+/Size 11
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+8507
+%%EOF
